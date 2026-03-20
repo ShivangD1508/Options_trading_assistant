@@ -1,7 +1,7 @@
 # Environment & secrets — NEVER commit these
 .env
-*.env
-.env.*
+.env.local
+.env.production
 
 # Robinhood token cache
 .tokens/
